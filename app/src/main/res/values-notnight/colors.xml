@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul_cielo">#4FC3F7</color>
+    <color name="fondo_app">#0F1720</color>
+    <color name="texto_principal">#E8EEF4</color>
+    <color name="texto_secundario">#9AA8B6</color>
+    <color name="borde_suave">#263240</color>
+    <color name="superficie">#17212B</color>
+</resources>
